@@ -1,0 +1,6 @@
+/* Estilos para todos los botones del componente */
+button {
+  margin: 5px 10px;    /* Margen exterior: 5px arriba/abajo, 10px izquierda/derecha */
+  padding: 5px;        /* Margen interior: 5px en todos los lados */
+  width: 75px;         /* Ancho fijo de 75px para todos los botones */
+}

@@ -1,0 +1,13 @@
+<!-- Layout principal del módulo Cinema -->
+<!-- Usa flexbox para organizar el sidebar y el contenido principal -->
+<section class="flex">
+  <!-- Sidebar de navegación - ancho fijo de 320px -->
+  <cinema-sidebar></cinema-sidebar>
+
+  <!-- Contenido principal - ocupa el espacio restante -->
+  <div class="flex-1">
+    <!-- RouterOutlet renderiza las rutas hijas aquí -->
+    <!-- Las páginas como now-playing, trending, movie/:id se muestran en esta área -->
+    <router-outlet></router-outlet>
+  </div>
+</section>

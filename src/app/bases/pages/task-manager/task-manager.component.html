@@ -1,0 +1,329 @@
+<!--
+  ========================================
+  COMPONENTE DE GESTIÓN DE TAREAS
+  ========================================
+  Este componente utiliza DaisyUI y Tailwind CSS para crear una interfaz moderna
+  y atractiva para gestionar tareas con estadísticas en tiempo real.
+-->
+
+<!--
+  CONTENEDOR PRINCIPAL
+  - min-h-screen: Altura mínima de toda la pantalla
+  - p-4: Padding de 1rem en todos los lados
+  - Nota: El fondo degradado se removió por el usuario
+-->
+<div class="min-h-screen p-4">
+  <!--
+    CONTENEDOR CENTRADO
+    - max-w-4xl: Ancho máximo de 56rem (896px)
+    - mx-auto: Centrado horizontalmente
+  -->
+  <div class="max-w-4xl mx-auto">
+
+    <!--
+      ========================================
+      HEADER CON DISEÑO MEJORADO
+      ========================================
+    -->
+    <div class="text-center mb-8">
+      <!--
+        ICONO CIRCULAR CON DEGRADADO
+        - inline-flex: Flexbox inline
+        - items-center justify-center: Centrado vertical y horizontal
+        - w-16 h-16: Ancho y alto de 4rem (64px)
+        - bg-gradient-to-r: Degradado de izquierda a derecha
+        - from-blue-500 to-purple-600: Colores del degradado
+        - rounded-full: Bordes completamente redondeados
+        - mb-4: Margen inferior de 1rem
+        - shadow-lg: Sombra grande
+      -->
+      <div class="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full mb-4 shadow-lg">
+        <span class="text-2xl"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none"><path fill="#fff" d="M22.044 3.87v13.39H17.26a.957.957 0 0 0-.957.957V23H2.914a.956.956 0 0 1-.957-.957V3.87a.957.957 0 0 1 .956-.957h18.174a.956.956 0 0 1 .957.957"/><path fill="#e3e3e3" d="M22.043 17.26L16.304 23v-4.783a.957.957 0 0 1 .957-.956z"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="M4.826 1v4.304M9.609 1v4.304M14.391 1v4.304M19.174 1v4.304M9.609 7.696l-2.87 2.87L5.305 9.13m4.304 3.827l-2.87 2.87l-1.434-1.436m6.217-4.782h6.217m-6.217 4.782h6.217" stroke-width="1"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="M22.044 3.87v13.39H17.26a.957.957 0 0 0-.957.957V23H2.914a.956.956 0 0 1-.957-.957V3.87a.957.957 0 0 1 .956-.957h18.174a.956.956 0 0 1 .957.957" stroke-width="1"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="M22.043 17.26L16.304 23v-4.783a.957.957 0 0 1 .957-.956z" stroke-width="1"/></g></svg></span>
+      </div>
+
+      <!--
+        TÍTULO PRINCIPAL CON EFECTO DEGRADADO
+        - text-4xl: Tamaño de fuente muy grande
+        - font-bold: Peso de fuente negrita
+        - bg-gradient-to-r: Degradado de izquierda a derecha
+        - from-blue-600 to-purple-600: Colores del degradado
+        - bg-clip-text: Recorta el fondo al texto
+        - text-transparent: Texto transparente (muestra el degradado)
+        - mb-2: Margen inferior de 0.5rem
+      -->
+      <h1 class="text-4xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent mb-2">
+        Gestión de Tareas
+      </h1>
+
+      <!--
+        SUBTÍTULO
+        - text-gray-600: Color de texto gris
+        - text-lg: Tamaño de fuente grande
+      -->
+      <p class="text-gray-600 text-lg">Sistema de Control de Actividades</p>
+    </div>
+
+    <!--
+      ========================================
+      CONTAINER DE ESTADÍSTICAS CON CARDS MODERNAS
+      ========================================
+    -->
+    <!--
+      GRID RESPONSIVO
+      - grid: Layout de cuadrícula
+      - md:grid-cols-2: 2 columnas en pantallas medianas y grandes
+      - gap-6: Espacio entre elementos de 1.5rem
+      - mb-8: Margen inferior de 2rem
+    -->
+    <div class="grid md:grid-cols-2 gap-6 mb-8">
+
+      <!--
+        CARD DE TAREAS COMPLETADAS
+        - card: Clase de DaisyUI para crear una tarjeta
+        - shadow-xl: Sombra extra grande
+        - border-0: Sin bordes
+        - hover:shadow-2xl: Sombra extra extra grande al hacer hover
+        - transition-all duration-300: Transición suave de 300ms para todos los cambios
+      -->
+      <div class="card shadow-xl border-0 hover:shadow-2xl transition-all duration-300">
+        <!--
+          CUERPO DE LA CARD
+          - card-body: Clase de DaisyUI para el contenido interno
+          - text-center: Texto centrado
+        -->
+        <div class="card-body text-center">
+          <!--
+            ICONO CIRCULAR VERDE
+            - w-12 h-12: Ancho y alto de 3rem (48px)
+            - bg-green-100: Fondo verde claro
+            - rounded-full: Bordes completamente redondeados
+            - flex items-center justify-center: Centrado con flexbox
+            - mx-auto: Centrado horizontalmente
+            - mb-4: Margen inferior de 1rem
+          -->
+          <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none"><path fill="#78eb7b" d="M1.987 13.704a1.084 1.084 0 0 0 0 1.534l5.203 5.204c.424.423 1.11.423 1.534 0l13.289-13.29a1.084 1.084 0 0 0 0-1.533l-2.06-2.06a1.084 1.084 0 0 0-1.533 0L7.957 14.022L5.58 11.644a1.085 1.085 0 0 0-1.534 0z"/><path fill="#c9f7ca" d="M7.957 17.167L20.76 4.365l-.809-.809a1.085 1.085 0 0 0-1.534 0L7.957 14.022L5.58 11.644a1.084 1.084 0 0 0-1.534 0l-.809.809z"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="M1.987 13.704a1.084 1.084 0 0 0 0 1.534l5.203 5.204c.424.423 1.11.423 1.534 0l13.289-13.29a1.084 1.084 0 0 0 0-1.533l-2.06-2.06a1.084 1.084 0 0 0-1.533 0L7.957 14.022L5.58 11.644a1.085 1.085 0 0 0-1.534 0z" stroke-width="1"/></g></svg></span>
+          </div>
+
+          <!--
+            TÍTULO DE LA CARD
+            - card-title: Clase de DaisyUI para títulos de cards
+            - text-gray-700: Color de texto gris oscuro
+            - justify-center: Centrado horizontal
+          -->
+          <h3 class="card-title text-gray-700 justify-center">Tareas Completadas</h3>
+
+          <!--
+            VALOR DE LA ESTADÍSTICA
+            - text-4xl: Tamaño de fuente muy grande
+            - font-bold: Peso de fuente negrita
+            - text-green-600: Color verde
+          -->
+          <div class="text-4xl font-bold text-green-600">{{ counter }}</div>
+        </div>
+      </div>
+
+      <!--
+        CARD DE TIEMPO TRANSCURRIDO
+        (Misma estructura que la anterior pero con colores azules)
+      -->
+      <div class="card shadow-xl border-0 hover:shadow-2xl transition-all duration-300">
+        <div class="card-body text-center">
+          <!--
+            ICONO CIRCULAR AZUL
+            - bg-blue-100: Fondo azul claro
+          -->
+          <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none"><path fill="#66e1ff" d="M12 22.543c5.821 0 10.54-4.72 10.54-10.542S17.822 1.459 12 1.459c-5.823 0-10.542 4.72-10.542 10.542s4.72 10.542 10.541 10.542"/><path fill="#c2f3ff" d="M4.545 19.455A10.542 10.542 0 0 1 19.453 4.547z"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="M12 22.543c5.821 0 10.54-4.72 10.54-10.542S17.822 1.459 12 1.459c-5.823 0-10.542 4.72-10.542 10.542s4.72 10.542 10.541 10.542" stroke-width="1"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="M12 6.96V12l5.5 5.043" stroke-width="1"/></g></svg></span>
+          </div>
+
+          <h3 class="card-title text-gray-700 justify-center">Tiempo Transcurrido</h3>
+
+          <!--
+            VALOR DEL TIEMPO
+            - text-blue-600: Color azul
+          -->
+          <div class="text-4xl font-bold text-blue-600">{{ counterSignal() }}s</div>
+        </div>
+      </div>
+    </div>
+
+    <!--
+      ========================================
+      CONTAINER DE ACCIONES CON BOTONES MEJORADOS
+      ========================================
+    -->
+    <!--
+      CARD DE ACCIONES
+      - mb-8: Margen inferior de 2rem
+    -->
+    <div class="card shadow-xl border-0 mb-8">
+      <div class="card-body">
+        <!--
+          TÍTULO DE ACCIONES
+          - mb-6: Margen inferior de 1.5rem
+          - flex items-center: Alineación vertical con flexbox
+        -->
+        <h3 class="card-title text-gray-700 mb-6 flex items-center">
+          <span class="text-2xl mr-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none"><path fill="#e3e3e3" d="M6.739 20.13h11.478V4.827a.957.957 0 0 0-.957-.956H5.782v15.304a.957.957 0 0 0 .957.957"/><path fill="#fff" d="M17.96 4.184a.95.95 0 0 0-.7-.314H5.782v12.494z"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="M6.739 20.13h11.478V4.827a.957.957 0 0 0-.957-.956H5.782v15.304a.957.957 0 0 0 .957.957" stroke-width="1"/><path fill="#ffdda1" d="m23 21.565l-.956-1.85v-4.367c.04-1.7-1.991-3.217-3.827-4.783v5.211l-.987-1.009a1.192 1.192 0 0 0-1.953.357a1.19 1.19 0 0 0 .247 1.305l2.693 2.745v1.435c.147.855.473 1.67.957 2.391"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="m23 21.565l-.956-1.85v-4.367c.04-1.7-1.991-3.217-3.827-4.783v5.211l-.987-1.009a1.192 1.192 0 0 0-1.953.357a1.19 1.19 0 0 0 .247 1.305l2.693 2.745v1.435c.147.855.473 1.67.957 2.391m.496-5.74l-1.453-1.484" stroke-width="1"/><path fill="#ffdda1" d="m1 2.435l.957 1.85v4.367c-.04 1.7 1.99 3.217 3.826 4.783V8.224l.987 1.009A1.191 1.191 0 1 0 8.476 7.57L5.783 4.826V3.391A6.1 6.1 0 0 0 4.826 1"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="m1 2.435l.957 1.85v4.367c-.04 1.7 1.99 3.217 3.826 4.783V8.224l.987 1.009A1.191 1.191 0 1 0 8.476 7.57L5.783 4.826V3.391A6.1 6.1 0 0 0 4.826 1M4.33 6.74l1.452 1.484" stroke-width="1"/></g></svg></span>
+          Acciones
+        </h3>
+
+        <!--
+          GRUPO DE BOTONES RESPONSIVO
+          - flex flex-col sm:flex-row: Columna en móvil, fila en pantallas pequeñas y mayores
+          - gap-4: Espacio entre botones de 1rem
+          - justify-center: Centrado horizontal
+        -->
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+
+          <!--
+            BOTÓN COMPLETAR TAREA
+            - btn btn-primary: Botón primario de DaisyUI
+            - btn-lg: Botón grande
+            - gap-2: Espacio entre elementos de 0.5rem
+            - hover:scale-105: Escala al 105% al hacer hover
+            - transition-transform duration-200: Transición de transformación de 200ms
+            - shadow-lg: Sombra grande
+          -->
+          <button class="btn btn-primary btn-lg gap-2 hover:scale-105 transition-transform duration-200 shadow-lg" (click)="increaseBy(1)">
+            <span class="text-xl"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none"><path fill="#78eb7b" d="M1.987 13.704a1.084 1.084 0 0 0 0 1.534l5.203 5.204c.424.423 1.11.423 1.534 0l13.289-13.29a1.084 1.084 0 0 0 0-1.533l-2.06-2.06a1.084 1.084 0 0 0-1.533 0L7.957 14.022L5.58 11.644a1.085 1.085 0 0 0-1.534 0z"/><path fill="#c9f7ca" d="M7.957 17.167L20.76 4.365l-.809-.809a1.085 1.085 0 0 0-1.534 0L7.957 14.022L5.58 11.644a1.084 1.084 0 0 0-1.534 0l-.809.809z"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="M1.987 13.704a1.084 1.084 0 0 0 0 1.534l5.203 5.204c.424.423 1.11.423 1.534 0l13.289-13.29a1.084 1.084 0 0 0 0-1.533l-2.06-2.06a1.084 1.084 0 0 0-1.533 0L7.957 14.022L5.58 11.644a1.085 1.085 0 0 0-1.534 0z" stroke-width="1"/></g></svg></span>
+            Completar Tarea
+          </button>
+
+          <!--
+            BOTÓN DESHACER
+            - btn-secondary: Botón secundario de DaisyUI
+          -->
+          <button class="btn btn-secondary btn-lg gap-2 hover:scale-105 transition-transform duration-200 shadow-lg" (click)="increaseBy(-1)">
+            <span class="text-xl"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none"><path fill="#ff808c" d="m7.45 12l-6.363 6.363a1.01 1.01 0 0 0 0 1.43l3.12 3.12a1.01 1.01 0 0 0 1.43 0L12 16.55l6.363 6.363a1.01 1.01 0 0 0 1.43 0l3.12-3.12a1.01 1.01 0 0 0 0-1.43L16.55 12l6.363-6.363a1.01 1.01 0 0 0 0-1.43l-3.12-3.12a1.01 1.01 0 0 0-1.43 0L12 7.45L5.637 1.088a1.01 1.01 0 0 0-1.43 0l-3.12 3.12a1.01 1.01 0 0 0 0 1.43z"/><path fill="#ffbfc5" d="m1.088 19.792l1.56 1.56L21.352 2.648l-1.56-1.56a1.01 1.01 0 0 0-1.43 0L12 7.45L5.637 1.087a1.01 1.01 0 0 0-1.43 0l-3.12 3.12a1.01 1.01 0 0 0 0 1.43L7.45 12l-6.362 6.363a1.01 1.01 0 0 0 0 1.43"/><path stroke="#191919" stroke-linecap="round" stroke-linejoin="round" d="m7.45 12l-6.363 6.363a1.01 1.01 0 0 0 0 1.43l3.12 3.12a1.01 1.01 0 0 0 1.43 0L12 16.55l6.363 6.363a1.01 1.01 0 0 0 1.43 0l3.12-3.12a1.01 1.01 0 0 0 0-1.43L16.55 12l6.363-6.363a1.01 1.01 0 0 0 0-1.43l-3.12-3.12a1.01 1.01 0 0 0-1.43 0L12 7.45L5.637 1.088a1.01 1.01 0 0 0-1.43 0l-3.12 3.12a1.01 1.01 0 0 0 0 1.43z" stroke-width="1"/></g></svg></span>
+            Deshacer
+          </button>
+
+          <!--
+            BOTÓN REINICIAR
+            - btn-error: Botón de error (rojo) de DaisyUI
+          -->
+          <button class="btn btn-error btn-lg gap-2 hover:scale-105 transition-transform duration-200 shadow-lg" (click)="resetCounter()">
+            <span class="text-xl">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" stroke="#530d0d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"><path d="m1 15.512l2.284-3.504l3.505 2.284m6.337-12.144c.67-.002 1.34.064 1.997.197m1.847.572a10 10 0 0 1 1.76.964m1.475 1.245c.468.482.888 1.01 1.248 1.577m.877 1.714c.243.625.424 1.273.535 1.934M23 12.28a10 10 0 0 1-.257 1.99m-.625 1.828a10 10 0 0 1-1.016 1.732m-1.287 1.438a10 10 0 0 1-1.608 1.202m-1.745.826a10 10 0 0 1-1.95.477m-1.932.079a10 10 0 0 1-1.981-.315m-1.814-.682a10 10 0 0 1-1.7-1.068M5.69 18.458a10 10 0 0 1-1.153-1.643"/><path d="M3.76 15.046a9.9 9.9 0 0 1-.475-3.038"/></g></svg></span>
+            Reiniciar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!--
+      ========================================
+      PANEL DE INFORMACIÓN CON DISEÑO MODERNO
+      ========================================
+    -->
+    <!--
+      CARD CON DEGRADADO DE FONDO
+      - bg-gradient-to-r: Degradado de izquierda a derecha
+      - from-indigo-500 to-purple-600: Colores del degradado
+      - text-white: Texto blanco
+      - shadow-2xl: Sombra extra extra grande
+    -->
+    <div class="card bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-2xl border-0">
+      <div class="card-body">
+        <!--
+          TÍTULO DEL PANEL
+          - text-white: Texto blanco
+          - mb-4: Margen inferior de 1rem
+        -->
+        <h4 class="card-title text-white mb-4 flex items-center">
+          <span class="text-2xl mr-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none"><path fill="#ffef5e" d="M20 11.85a8.12 8.12 0 0 1-8 8.14a7.88 7.88 0 0 1-8.001-7.861a8.12 8.12 0 0 1 8-8.14A7.883 7.883 0 0 1 20 11.85"/><path fill="#fff9bf" d="M6.314 17.685L17.7 6.3A7.75 7.75 0 0 0 12 3.99a8.049 8.049 0 0 0-5.686 13.7z"/><path stroke="#530d0d" stroke-linecap="round" stroke-linejoin="round" d="M20 11.85a8.12 8.12 0 0 1-8 8.14a7.88 7.88 0 0 1-8.001-7.861a8.12 8.12 0 0 1 8-8.14A7.883 7.883 0 0 1 20 11.85m-8.001 1.14V7.987" stroke-width="1"/><path stroke="#530d0d" stroke-linecap="round" stroke-linejoin="round" d="M12.249 15.758a.25.25 0 0 0-.25-.246m.005.5a.25.25 0 0 0 .245-.254m-.25.254h.005m-.253-.246a.25.25 0 0 0 .249.246m-.001-.5a.25.25 0 0 0-.245.254m.244-.254h-.004m-7.495 4.523a11 11 0 0 1-.045-16.05m15.069-.022a11 11 0 0 1-.023 16.074" stroke-width="1"/></g></svg></span>
+          Información del Sistema
+        </h4>
+
+        <!--
+          DESCRIPCIÓN
+          - text-indigo-100: Color de texto indigo claro
+          - mb-6: Margen inferior de 1.5rem
+        -->
+        <p class="text-indigo-100 mb-6">
+          Este panel muestra estadísticas en tiempo real de las actividades gestionadas.
+        </p>
+
+        <!--
+          ========================================
+          BARRA DE PROGRESO MEJORADA
+          ========================================
+        -->
+        <div class="mb-4">
+          <!--
+            ENCABEZADO DE LA BARRA DE PROGRESO
+            - flex justify-between: Espacio entre elementos
+            - items-center: Alineación vertical
+            - mb-2: Margen inferior de 0.5rem
+          -->
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-sm font-medium">Progreso</span>
+            <span class="text-sm font-bold">{{ getProgressPercentage() }}%</span>
+          </div>
+
+          <!--
+            CONTENEDOR DE LA BARRA DE PROGRESO
+            - w-full: Ancho completo
+            - bg-white/20: Fondo blanco con 20% de opacidad
+            - rounded-full: Bordes completamente redondeados
+            - h-3: Altura de 0.75rem
+            - overflow-hidden: Oculta el contenido que se desborda
+          -->
+          <div class="w-full bg-white/20 rounded-full h-3 overflow-hidden">
+            <!--
+              BARRA DE PROGRESO DINÁMICA
+              - h-full: Altura completa del contenedor
+              - bg-gradient-to-r: Degradado de izquierda a derecha
+              - from-yellow-400 to-orange-500: Colores del degradado
+              - rounded-full: Bordes completamente redondeados
+              - transition-all duration-500 ease-out: Transición suave de 500ms
+              - shadow-inner: Sombra interna
+              - [style.width.%]: Binding dinámico del ancho basado en el progreso
+            -->
+            <div
+              class="h-full bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full transition-all duration-500 ease-out shadow-inner"
+              [style.width.%]="getProgressPercentage()">
+            </div>
+          </div>
+        </div>
+
+        <!--
+          ========================================
+          INDICADORES ADICIONALES
+          ========================================
+        -->
+        <!--
+          GRID DE INDICADORES
+          - grid grid-cols-2: Cuadrícula de 2 columnas
+          - gap-4: Espacio entre elementos de 1rem
+          - mt-4: Margen superior de 1rem
+        -->
+        <div class="grid grid-cols-2 gap-4 mt-4">
+
+          <!--
+            INDICADOR DE TOTAL DE TAREAS
+            - bg-white/10: Fondo blanco con 10% de opacidad
+            - rounded-lg: Bordes redondeados
+            - p-3: Padding de 0.75rem
+            - text-center: Texto centrado
+          -->
+          <div class="bg-white/10 rounded-lg p-3 text-center">
+            <div class="text-2xl font-bold">{{ counter }}</div>
+            <div class="text-xs text-indigo-200">Total Tareas</div>
+          </div>
+
+          <!--
+            INDICADOR DE SEGUNDOS
+            - text-indigo-200: Color de texto indigo claro
+          -->
+          <div class="bg-white/10 rounded-lg p-3 text-center">
+            <div class="text-2xl font-bold">{{ counterSignal() }}</div>
+            <div class="text-xs text-indigo-200">Segundos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

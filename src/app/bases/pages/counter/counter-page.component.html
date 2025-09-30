@@ -1,0 +1,23 @@
+<!-- Interpolación de datos: {{ }} muestra el valor de la propiedad 'counter' -->
+<!-- Esta es la forma tradicional de mostrar datos en Angular -->
+<h1>Counter {{ counter }}</h1>
+
+<!-- Interpolación con Signal: {{ counterSignal() }} -->
+<!-- Los signals se llaman como funciones con () -->
+<!-- Esto es la nueva forma reactiva de Angular 16+ -->
+<h1>Counter Signal {{ counterSignal() }}</h1>
+
+<!-- Línea separadora visual -->
+<hr>
+
+<!-- Event Binding: (click) ejecuta el método cuando se hace clic -->
+<!-- increaseBy(1) incrementa el contador en 1 -->
+<button (click)="increaseBy(1)">+1</button>
+
+<!-- Event Binding: (click) ejecuta el método cuando se hace clic -->
+<!-- increaseBy(-1) decrementa el contador en 1 -->
+<button (click)="increaseBy(-1)">-1</button>
+
+<!-- Event Binding: (click) ejecuta el método cuando se hace clic -->
+<!-- resetCounter() reinicia ambos contadores a 0 -->
+<button (click)="resetCounter()">Reset</button>

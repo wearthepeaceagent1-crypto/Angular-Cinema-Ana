@@ -1,0 +1,22 @@
+<div class="p-8">
+  <h1 class="text-4xl font-bold mb-2">Tendencias</h1>
+  <p class="mb-8 text-lg">Descubre las películas más populares del momento.</p>
+
+  @if (isLoading()) {
+    <div class="flex justify-center items-center h-96">
+      <span class="loading loading-spinner loading-lg"></span>
+    </div>
+  } @else {
+    @if (movies().length > 0) {
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
+        @for (movie of movies(); track movie.id) {
+          <cinema-movie-card [movie]="movie" />
+        }
+      </div>
+    } @else {
+      <div class="flex justify-center items-center h-96">
+        <p>No se encontraron películas en tendencia en este momento.</p>
+      </div>
+    }
+  }
+</div>
